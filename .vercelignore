@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+!.env.example
+*.mp4
+*.mov
+*.mkv
+*.webm
+results
+data
+.pytest*
+**/__pycache__
+.venv
+node_modules
+dist
+release
